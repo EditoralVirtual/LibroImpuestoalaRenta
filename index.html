@@ -4,9 +4,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Descargar PDF</title>
+
+    <title>Descargar Libro - Impuesto a la Renta</title>
 
     <style>
+        * {
+            box-sizing: border-box;
+        }
+
         body {
             font-family: Arial, sans-serif;
             background: #f1f5f9;
@@ -15,33 +20,57 @@
             align-items: center;
             min-height: 100vh;
             margin: 0;
+            padding: 20px;
         }
 
         .contenedor {
             background: white;
-            padding: 40px;
+            padding: 45px 30px;
             border-radius: 15px;
             text-align: center;
-            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            box-shadow: 0 5px 20px rgba(0,0,0,0.10);
+            max-width: 500px;
+            width: 100%;
+        }
+
+        .icono {
+            font-size: 65px;
+            margin-bottom: 15px;
         }
 
         h1 {
             color: #1e293b;
+            font-size: 26px;
+            margin-bottom: 15px;
+        }
+
+        p {
+            color: #64748b;
+            font-size: 16px;
+            line-height: 1.6;
         }
 
         .boton {
             display: inline-block;
             background: #2563eb;
             color: white;
-            padding: 15px 30px;
+            padding: 16px 30px;
             text-decoration: none;
             border-radius: 8px;
             font-size: 18px;
-            margin-top: 15px;
+            font-weight: bold;
+            margin-top: 20px;
+            transition: background 0.3s;
         }
 
         .boton:hover {
             background: #1d4ed8;
+        }
+
+        .pie {
+            margin-top: 25px;
+            font-size: 13px;
+            color: #94a3b8;
         }
     </style>
 </head>
@@ -49,12 +78,27 @@
 <body>
 
     <div class="contenedor">
-        <h1>Descarga tu documento</h1>
-        <p>Haz clic en el botón para descargar el archivo PDF.</p>
 
-        <a href="documento.pdf" download class="boton">
-            Descargar PDF
+        <div class="icono">📕</div>
+
+        <h1>Libro Impuesto a la Renta</h1>
+
+        <p>
+            Ya puedes descargar el documento en formato PDF.
+            Haz clic en el siguiente botón.
+        </p>
+
+        <a
+            href="./Libro_Impuesto_a_la_Renta.pdf"
+            download="Libro_Impuesto_a_la_Renta.pdf"
+            class="boton">
+            ⬇ Descargar PDF
         </a>
+
+        <div class="pie">
+            Documento digital · Formato PDF
+        </div>
+
     </div>
 
 </body>
