@@ -5,236 +5,417 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Impuesto a la Renta | Libro PDF</title>
+<title>Impuesto a la Renta | Libro Digital</title>
 
-<meta name="description" content="Consulta la portada del libro Impuesto a la Renta y descarga la publicación completa en PDF.">
+<meta name="description" content="Descarga el libro Impuesto a la Renta en formato PDF.">
+
+<meta name="theme-color" content="#101d35">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
 
 <style>
+
+:root {
+    --navy: #101d35;
+    --navy-light: #1b2e4b;
+    --gold: #c9a96e;
+    --gold-light: #e5d0a5;
+    --white: #ffffff;
+    --muted: #aab6c8;
+}
+
 * {
-    box-sizing: border-box;
     margin: 0;
     padding: 0;
+    box-sizing: border-box;
 }
 
 body {
-    font-family: Arial, sans-serif;
-    background: #eef1f5;
-    color: #18263d;
+    font-family: 'DM Sans', sans-serif;
+    background: #f3f5f8;
+    color: var(--navy);
     min-height: 100vh;
+    display: flex;
+    flex-direction: column;
 }
+
+/* ENCABEZADO */
 
 header {
-    background: #14243d;
+    background: var(--navy);
+    padding: 25px 7%;
+    border-bottom: 1px solid rgba(201,169,110,.4);
+}
+
+.header-content {
+    max-width: 1150px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.brand {
     color: white;
-    padding: 24px 20px;
-    text-align: center;
-    border-bottom: 4px solid #bd9b60;
-}
-
-header h1 {
-    font-family: Georgia, serif;
-    font-size: 25px;
-    font-weight: normal;
-    letter-spacing: .5px;
-}
-
-header p {
-    color: #c7d0dc;
     font-size: 12px;
-    margin-top: 9px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.header-label {
+    color: var(--gold-light);
+    font-size: 10px;
     letter-spacing: 2px;
 }
+
+/* CONTENIDO */
 
 main {
-    max-width: 1000px;
-    margin: 45px auto;
-    padding: 0 20px;
-}
-
-.intro {
-    text-align: center;
-    margin-bottom: 28px;
-}
-
-.intro h2 {
-    font-family: Georgia, serif;
-    font-size: 30px;
-    margin-bottom: 12px;
-    color: #14243d;
-}
-
-.intro p {
-    color: #68758a;
-    font-size: 15px;
-    line-height: 1.7;
-}
-
-.preview-container {
-    background: white;
-    padding: 18px;
-    border-radius: 10px;
-    box-shadow: 0 8px 30px rgba(0,0,0,.09);
-    max-width: 720px;
-    margin: auto;
-}
-
-.preview-title {
-    text-align: center;
-    color: #778397;
-    font-size: 11px;
-    letter-spacing: 2px;
-    margin: 8px 0 16px;
-}
-
-.pdf-preview {
     width: 100%;
-    height: 750px;
-    border: 1px solid #e0e4ea;
-    background: #f5f5f5;
-    display: block;
+    max-width: 1150px;
+    margin: auto;
+    padding: 65px 25px;
 }
 
-.download-section {
+.hero {
+    background: var(--navy);
+    min-height: 510px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
     text-align: center;
-    padding: 35px 15px 15px;
+    padding: 70px 25px;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 20px 55px rgba(16,29,53,.13);
 }
 
-.download-section p {
-    color: #64748b;
-    font-size: 14px;
-    margin-bottom: 20px;
-    line-height: 1.7;
+.hero::before {
+    content: "";
+    position: absolute;
+    width: 400px;
+    height: 400px;
+    border: 1px solid rgba(201,169,110,.15);
+    border-radius: 50%;
+    top: -240px;
+    left: -120px;
 }
+
+.hero::after {
+    content: "";
+    position: absolute;
+    width: 400px;
+    height: 400px;
+    border: 1px solid rgba(201,169,110,.15);
+    border-radius: 50%;
+    bottom: -260px;
+    right: -100px;
+}
+
+.content {
+    max-width: 680px;
+    position: relative;
+    z-index: 1;
+}
+
+.eyebrow {
+    color: var(--gold);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 4px;
+    margin-bottom: 30px;
+}
+
+.decorative-line {
+    width: 55px;
+    height: 2px;
+    background: var(--gold);
+    margin: 0 auto 30px;
+}
+
+h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(42px, 6vw, 65px);
+    line-height: 1.15;
+    color: white;
+    font-weight: 500;
+    margin-bottom: 25px;
+}
+
+.description {
+    color: #c2ccda;
+    font-size: 15px;
+    line-height: 1.9;
+    max-width: 540px;
+    margin: 0 auto 35px;
+}
+
+/* INFORMACION */
+
+.information {
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+    margin-bottom: 38px;
+    flex-wrap: wrap;
+}
+
+.info-item {
+    border-left: 2px solid var(--gold);
+    padding-left: 12px;
+    text-align: left;
+}
+
+.info-label {
+    color: var(--muted);
+    font-size: 9px;
+    letter-spacing: 2px;
+}
+
+.info-value {
+    color: white;
+    font-size: 13px;
+    font-weight: 600;
+    margin-top: 6px;
+}
+
+/* BOTON DE DESCARGA */
 
 .download-button {
     display: inline-flex;
-    align-items: center;
     justify-content: center;
-    gap: 12px;
-    background: #14243d;
-    color: white;
-    padding: 18px 32px;
+    align-items: center;
+    gap: 13px;
+    background: var(--gold);
+    color: var(--navy);
     text-decoration: none;
-    font-size: 14px;
-    font-weight: bold;
-    letter-spacing: 1px;
-    border-radius: 5px;
-    transition: .25s;
+    padding: 19px 32px;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 1.2px;
+    border-radius: 2px;
+    transition: all .3s ease;
 }
 
 .download-button:hover {
-    background: #bd9b60;
-    color: #14243d;
-    transform: translateY(-2px);
+    background: var(--gold-light);
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px rgba(201,169,110,.2);
 }
 
 .download-button svg {
-    width: 21px;
-    height: 21px;
+    width: 20px;
+    height: 20px;
 }
+
+/* TEXTO INFERIOR */
+
+.bottom-section {
+    text-align: center;
+    padding: 42px 15px 15px;
+}
+
+.bottom-title {
+    color: var(--navy);
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    margin-bottom: 13px;
+}
+
+.bottom-text {
+    color: #778397;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+/* PIE DE PAGINA */
 
 footer {
+    background: #0b162a;
+    padding: 25px 15px;
     text-align: center;
-    padding: 28px 15px;
-    color: #8993a2;
-    font-size: 12px;
-    margin-top: 35px;
+    margin-top: auto;
 }
 
+footer p {
+    color: #aab6c8;
+    font-size: 11px;
+    letter-spacing: 1px;
+}
+
+/* CELULARES */
+
 @media(max-width: 600px) {
+
+    header {
+        padding: 21px 18px;
+    }
+
+    .header-label {
+        font-size: 8px;
+        letter-spacing: 1px;
+    }
+
+    .brand {
+        font-size: 10px;
+        letter-spacing: 2px;
+    }
+
     main {
-        margin: 30px auto;
-        padding: 0 12px;
+        padding: 30px 14px;
     }
 
-    .intro h2 {
-        font-size: 25px;
+    .hero {
+        min-height: 520px;
+        padding: 55px 22px;
     }
 
-    .preview-container {
-        padding: 9px;
+    h1 {
+        font-size: 43px;
     }
 
-    .pdf-preview {
-        height: 580px;
+    .description {
+        font-size: 14px;
+    }
+
+    .information {
+        gap: 20px;
     }
 
     .download-button {
         width: 100%;
-        padding: 17px 10px;
-        font-size: 12px;
+        padding: 19px 12px;
+        font-size: 11px;
+    }
+
+    .bottom-section {
+        padding-top: 30px;
     }
 }
+
 </style>
 </head>
 
 <body>
 
 <header>
-    <h1>IMPUESTO A LA RENTA</h1>
-    <p>PUBLICACIÓN DIGITAL</p>
+    <div class="header-content">
+
+        <div class="brand">
+            BIBLIOTECA DIGITAL
+        </div>
+
+        <div class="header-label">
+            PUBLICACIÓN ACADÉMICA
+        </div>
+
+    </div>
 </header>
 
 <main>
 
-    <section class="intro">
-        <h2>Libro Impuesto a la Renta</h2>
-        <p>
-            Consulta la primera página de la publicación
-            y descarga el documento completo en PDF.
-        </p>
-    </section>
+    <section class="hero">
 
-    <section class="preview-container">
+        <div class="content">
 
-        <div class="preview-title">
-            PORTADA ORIGINAL DEL LIBRO
+            <div class="eyebrow">
+                LIBRO DIGITAL
+            </div>
+
+            <div class="decorative-line"></div>
+
+            <h1>
+                Impuesto<br>
+                a la Renta
+            </h1>
+
+            <p class="description">
+                Accede a esta publicación académica
+                en formato digital. Descarga el documento
+                completo y consúltalo cuando lo necesites.
+            </p>
+
+            <div class="information">
+
+                <div class="info-item">
+                    <div class="info-label">
+                        PUBLICACIÓN
+                    </div>
+                    <div class="info-value">
+                        Libro digital
+                    </div>
+                </div>
+
+                <div class="info-item">
+                    <div class="info-label">
+                        FORMATO
+                    </div>
+                    <div class="info-value">
+                        PDF
+                    </div>
+                </div>
+
+                <div class="info-item">
+                    <div class="info-label">
+                        ACCESO
+                    </div>
+                    <div class="info-value">
+                        Descarga digital
+                    </div>
+                </div>
+
+            </div>
+
+            <a
+                class="download-button"
+                href="https://github.com/EditoralVirtual/LibroImpuestoalaRenta/raw/refs/heads/main/Libro%20impuesto%20a%20la%20renta.pdf"
+                download="Libro impuesto a la renta.pdf">
+
+                <svg xmlns="http://www.w3.org/2000/svg"
+                     viewBox="0 0 24 24"
+                     fill="none"
+                     stroke="currentColor"
+                     stroke-width="2"
+                     stroke-linecap="round"
+                     stroke-linejoin="round">
+
+                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                    <polyline points="7 10 12 15 17 10"/>
+                    <line x1="12" y1="15" x2="12" y2="3"/>
+
+                </svg>
+
+                DESCARGAR LIBRO COMPLETO EN PDF
+
+            </a>
+
         </div>
 
-        <iframe
-            class="pdf-preview"
-            src="https://raw.githubusercontent.com/EditoralVirtual/LibroImpuestoalaRenta/main/Libro%20impuesto%20a%20la%20renta.pdf#page=1&toolbar=0&navpanes=0&view=FitH"
-            title="Primera página del libro Impuesto a la Renta">
-        </iframe>
-
     </section>
 
-    <section class="download-section">
+    <section class="bottom-section">
 
-        <p>
-            Para obtener el documento completo,
-            pulsa el siguiente botón.
+        <div class="bottom-title">
+            CONOCIMIENTO Y FORMACIÓN PROFESIONAL
+        </div>
+
+        <p class="bottom-text">
+            Acceso digital a publicaciones académicas.
+            <br>
+            Descarga y consulta el documento completo.
         </p>
-
-        <a
-            class="download-button"
-            href="https://github.com/EditoralVirtual/LibroImpuestoalaRenta/raw/refs/heads/main/Libro%20impuesto%20a%20la%20renta.pdf"
-            download="Libro impuesto a la renta.pdf">
-
-            <svg xmlns="http://www.w3.org/2000/svg"
-                 viewBox="0 0 24 24"
-                 fill="none"
-                 stroke="currentColor"
-                 stroke-width="2"
-                 stroke-linecap="round"
-                 stroke-linejoin="round">
-
-                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
-                <polyline points="7 10 12 15 17 10"/>
-                <line x1="12" y1="15" x2="12" y2="3"/>
-
-            </svg>
-
-            DESCARGAR LIBRO COMPLETO EN PDF
-
-        </a>
 
     </section>
 
 </main>
 
 <footer>
-    Libro Impuesto a la Renta · Documento digital
+    <p>
+        IMPUESTO A LA RENTA · PUBLICACIÓN DIGITAL
+    </p>
 </footer>
 
 </body>
